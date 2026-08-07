@@ -10,7 +10,6 @@ const App = () => {
       const stream = await navigator.mediaDevices.getUserMedia({
         video: true,
       });
-
       AccessCamera.current.srcObject = stream;
     };
 
