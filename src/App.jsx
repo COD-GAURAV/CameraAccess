@@ -31,8 +31,6 @@ const App = () => {
     
     setPhoto(image)
 
-    console.log(video.width)
-    console.log(video.height)
   };
 
   return (
@@ -42,12 +40,9 @@ const App = () => {
           <h1 className=" text-4xl sm:text-8xl font-bold">CAMERA</h1>
           <video
             ref={AccessCamera}
-            // className=" h-70 sm:h-[70%]"
+            className=" h-70 sm:h-[70%]"
             autoPlay
             playsInline
-
-            width={650}
-
             style={{
               filter: `brightness(${Brightness}%) saturate(${Saturation}%) contrast(${Contrast}%)`,
             }}
