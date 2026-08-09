@@ -36,18 +36,18 @@ const App = () => {
   return (
     <>
       <div className="h-screen w-full flex flex-col sm:flex-row justify-around items-center p-10">
-        <div className="flex justify-center items-center flex-col h-screen w-[50%]">
+        <div className="flex justify-center items-center flex-col h-screen sm:w-[50%] mt-10">
           <h1 className=" text-4xl sm:text-8xl font-bold">CAMERA</h1>
           <video
             ref={AccessCamera}
-            className=" h-70 sm:h-[70%]"
+            className=" w-full sm:h-[70%]"
             autoPlay
             playsInline
             style={{
               filter: `brightness(${Brightness}%) saturate(${Saturation}%) contrast(${Contrast}%)`,
             }}
           ></video>
-          <div className="mt-5">
+          <div className="mt-2">
             <button
               className="p-3 bg-violet-400  rounded-2xl"
               onClick={CameraPhotos}
@@ -55,7 +55,7 @@ const App = () => {
               CLICK PHOTO
             </button>
           </div>
-          <div className=" sm:flex gap-[4vw] p-15">
+          <div className=" sm:flex gap-[4vw] p-5 mb-15">
             <div className="">
               <h1>Brightness</h1>
               <div className="flex">
@@ -101,12 +101,12 @@ const App = () => {
             </div>
           </div>
         </div>
-        <div className="flex justify-center items-center flex-col h-screen w-[50%]">
-          <canvas id="Canvas" ref={Canvas} width={400} height={250}></canvas>
+        <div className="flex justify-center items-center flex-col h-screen w-[50%] py-5">
+          <canvas id="Canvas" ref={Canvas}  className=" h-70 w-55   sm:h-[250px] sm:w-[400px]"></canvas>
         </div>
       </div>
     </>
   );
 };
-
+80
 export default App;
